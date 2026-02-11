@@ -1,0 +1,9 @@
+﻿{
+  "SetCollisionBounds": {
+    "signatures": {
+      "library": "server",
+      "windows": "48 81 C1 ? ? ? ? E9 ? ? ? ? CC CC CC CC 48 83 EC ? 4C 8B C2",
+      "linux": "48 81 C7 ? ? ? ? E9 ? ? ? ? CC CC CC CC 55 48 8D 15"
+    }
+  }
+}
